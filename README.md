@@ -1,6 +1,7 @@
 # SmartWell
 Sumur Pintar Berbasis IoT - IoT Smart Well
 
+Piranti Cerdas - IoT
 ---
 
 Pictures :
